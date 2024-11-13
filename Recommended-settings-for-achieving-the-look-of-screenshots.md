@@ -8,5 +8,5 @@ I'm using playnite with the resolution of 1080p (1920x1080). If yours is 2K or h
 ![Layout](https://github.com/user-attachments/assets/f943f247-ce29-4cb1-a1b6-aa8d7dc10d6a)
 ![TopPanel](https://github.com/user-attachments/assets/d18c84ac-2b64-4e8c-8b69-5ac437cedd56) 
 
-##Add-ons
+## Add-ons
 For now, they don't need special set. Default is OK.
