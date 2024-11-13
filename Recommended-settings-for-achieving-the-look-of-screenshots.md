@@ -1,1 +1,1 @@
-Welcome to the FusionX wiki!
+Sorry, not finished yet. But, will do soon.
