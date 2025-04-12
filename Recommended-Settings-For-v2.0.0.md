@@ -1,7 +1,8 @@
 ![Frame 830](https://github.com/user-attachments/assets/9f0711df-117f-491a-addb-718904d273e9)
 ![Frame 836](https://github.com/user-attachments/assets/59a440d9-d97a-4be5-89f3-6d7372fab449)
-Put the SideBar at the very left.
-![Frame 837](https://github.com/user-attachments/assets/6b0f8a79-57f5-4397-b8c2-32bf4a8e0eb1)
+![Frame 839](https://github.com/user-attachments/assets/af6d1d68-c586-47fb-a682-c0793c7133e2)
+
+![Frame 841](https://github.com/user-attachments/assets/1dcd8945-dea4-4e7c-958f-fd182b768e7c)
 
 ![Frame 831](https://github.com/user-attachments/assets/9257661d-86c3-4293-b2ff-386bfbe2868a)
 ![Frame 838](https://github.com/user-attachments/assets/98ef7d46-6b3e-448d-802c-65248ea7b943)
