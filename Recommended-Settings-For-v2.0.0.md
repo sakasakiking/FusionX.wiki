@@ -6,7 +6,7 @@
 ![Frame 834](https://github.com/user-attachments/assets/93f8c616-1313-4634-b6f8-5db75ddbffb7)
 ![Frame 835](https://github.com/user-attachments/assets/cc1fcb56-a9a4-4c18-a73b-bedeb715f60d)
 
-## Extra video Settings
+## Extra Video Settings
 You can choose to display video:
 - At the top like the game background.
 - On the game overview tab.
