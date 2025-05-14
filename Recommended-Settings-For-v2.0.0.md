@@ -7,8 +7,7 @@
 ![Frame 835](https://github.com/user-attachments/assets/cc1fcb56-a9a4-4c18-a73b-bedeb715f60d)
 
 ## Extra Video Settings
-![GuideWiki_VideoSettings](https://github.com/user-attachments/assets/ed998095-9f10-49e4-89c6-9857d15caf86)
-
+![GuideWiki_VideoSettings](https://github.com/user-attachments/assets/0863f1ce-fda7-42d9-90df-16603c36bd32)
 
 ![Frame 842](https://github.com/user-attachments/assets/11fd187f-e443-4d47-a6f3-99e68ac1ef13)
 
