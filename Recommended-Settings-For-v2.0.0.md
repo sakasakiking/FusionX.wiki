@@ -1,6 +1,5 @@
 ## Menu -> Settings
-<img width="1024" height="3695" alt="GuideWiki_GeneralSettings" src="https://github.com/user-attachments/assets/10d672ae-8037-415f-98ce-be9e57602218" />
-
+![GuideWiki_SystemSettings](https://github.com/user-attachments/assets/10d672ae-8037-415f-98ce-be9e57602218)
 
 ## Extra Video Settings
 ![GuideWiki_VideoSettings](https://github.com/user-attachments/assets/0863f1ce-fda7-42d9-90df-16603c36bd32)
