@@ -1,5 +1,5 @@
 ## Menu -> Settings
-![GuideWiki_SystemSettings](https://github.com/user-attachments/assets/10d672ae-8037-415f-98ce-be9e57602218)
+![GuideWiki_SystemSettings](https://github.com/user-attachments/assets/0e5a900a-d65f-438c-ac87-530056ef2b1e)
 
 ## Extra Video Settings
 ![GuideWiki_VideoSettings](https://github.com/user-attachments/assets/0863f1ce-fda7-42d9-90df-16603c36bd32)
