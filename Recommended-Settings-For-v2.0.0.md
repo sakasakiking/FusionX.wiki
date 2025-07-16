@@ -7,7 +7,7 @@
 ![Frame 842](https://github.com/user-attachments/assets/11fd187f-e443-4d47-a6f3-99e68ac1ef13)
 
 ## Interface of Detail View (Same as the Grid View)
-![GuideWiki_Interface](https://github.com/user-attachments/assets/db5502d3-6b81-4248-b2e4-f6c88bf3c56a)
+![GuideWiki_Interface](https://github.com/user-attachments/assets/b1f70d4c-1434-4b36-b82e-789febec2f99)
 
 ## Add-ons Settings
 ### ThemeExtras
