@@ -6,13 +6,13 @@
 
 ![Frame 842](https://github.com/user-attachments/assets/11fd187f-e443-4d47-a6f3-99e68ac1ef13)
 
-## Interface of Detail View 
-![Frame 836](https://github.com/user-attachments/assets/59a440d9-d97a-4be5-89f3-6d7372fab449)
-![Frame 839](https://github.com/user-attachments/assets/af6d1d68-c586-47fb-a682-c0793c7133e2)
-![Frame 841](https://github.com/user-attachments/assets/1dcd8945-dea4-4e7c-958f-fd182b768e7c)
+## Interface of Detail View (Same as the Grid View)
+![GuideWiki_Interface](https://github.com/user-attachments/assets/db5502d3-6b81-4248-b2e4-f6c88bf3c56a)
 
-## Interface of Grid View 
-![Frame 838](https://github.com/user-attachments/assets/98ef7d46-6b3e-448d-802c-65248ea7b943)
+## Add-ons Settings
+###ThemeExtras
+
+## Usage of ThemeModifier
 
 
 
