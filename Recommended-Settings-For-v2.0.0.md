@@ -10,7 +10,7 @@
 ![GuideWiki_Interface](https://github.com/user-attachments/assets/db5502d3-6b81-4248-b2e4-f6c88bf3c56a)
 
 ## Add-ons Settings
-###ThemeExtras
+### ThemeExtras
 
 ## Usage of ThemeModifier
 
