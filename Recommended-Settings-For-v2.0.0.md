@@ -13,6 +13,7 @@
 ![GuideWiki_Add-ons_ExtraMetadataLoader_Logo](https://github.com/user-attachments/assets/a4ab3581-d021-4e5c-8daa-3908f4b1cc67)
 
 ## Usage of ThemeModifier
+![GuideWiki_ThemeModifier](https://github.com/user-attachments/assets/f4516a6a-a190-4466-87a9-6955fce82e82)
 
 
 
