@@ -10,7 +10,11 @@
 ![GuideWiki_Interface](https://github.com/user-attachments/assets/b1f70d4c-1434-4b36-b82e-789febec2f99)
 
 ## Add-ons Settings
-### ThemeExtras
+### Extra Metadata Loader
+#### Extra Video Setting
+![GuideWiki_Add-ons_ExtraMetadataLoader_Video](https://github.com/user-attachments/assets/30bcef28-74fc-4188-9561-2ce0d1c7dec6)
+#### Extra Logo Setting
+![GuideWiki_Add-ons_ExtraMetadataLoader_Logo](https://github.com/user-attachments/assets/a4ab3581-d021-4e5c-8daa-3908f4b1cc67)
 
 ## Usage of ThemeModifier
 
